@@ -10,8 +10,8 @@ Diese werden im docker-compose.yml gesetzt
 
 | **Parameter** | **Definition** |
 |----------|:-------------:|------:|
-| CONSUMER_KEY |Der Consumer Key der von Twitter bereitgestellt wird, im Default ist der Wert leer |
-| CONSUMER_SECRET | Das Consumer Secret das von Twitter bereitgestellt wird, im Default ist der Wert leer |
-| ACCESS_TOKEN | Der Access Token der von Twitter bereitgestellt wird, im Default ist der Wert leer |
-| ACCESS_TOKEN_SECRET | Das Token Secret der von Twitter bereitgestellt wird, im Default ist der Wert leer |
+| 'CONSUMER_KEY' |Der Consumer Key der von Twitter bereitgestellt wird, im Default ist der Wert leer |
+| 'CONSUMER_SECRET' | Das Consumer Secret das von Twitter bereitgestellt wird, im Default ist der Wert leer |
+| 'ACCESS_TOKEN' | Der Access Token der von Twitter bereitgestellt wird, im Default ist der Wert leer |
+| 'ACCESS_TOKEN_SECRET' | Das Token Secret der von Twitter bereitgestellt wird, im Default ist der Wert leer |
 
