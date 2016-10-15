@@ -18,6 +18,7 @@ docker run --rm -it \
 
 # Konfigurations-Parameter
 Dieses Image wird durch folgende Environment-Variablen konfiguriert:
+
 | **Parameter** | **Definition** |
 |----------|:-------------:|------:|
 | `CONSUMER_KEY` |Der Consumer Key der von Twitter bereitgestellt wird, im Default ist der Wert leer |
