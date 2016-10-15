@@ -8,9 +8,10 @@ Da die Credentials nicht gesetzt sind wird als erstes vermutlich ein 401 Fehler 
 
 Diese werden im docker-compose.yml gesetzt
 
-|**Parameter**|** Definition **|
-|CONSUMER_KEY|Der Consumer Key der von Twitter übermittelt wird, im Default ist der Wert leer|
-|CONSUMER_SECRET|Das Consumer Secret das von Twitter übermittelt wird, im Default ist der Wert leer|
-|ACCESS_TOKEN|Der Access Token der von Twitter übermittelt wird, im Default ist der Wert leer|
-|ACCESS_TOKEN_SECRET|Das Token Secret der von Twitter übermittelt wird, im Default ist der Wert leer|
+| **Parameter** | **Definition** |
+|----------|:-------------:|------:|
+| CONSUMER_KEY |Der Consumer Key der von Twitter übermittelt wird, im Default ist der Wert leer |
+| CONSUMER_SECRET | Das Consumer Secret das von Twitter übermittelt wird, im Default ist der Wert leer |
+| ACCESS_TOKEN | Der Access Token der von Twitter übermittelt wird, im Default ist der Wert leer |
+| ACCESS_TOKEN_SECRET | Das Token Secret der von Twitter übermittelt wird, im Default ist der Wert leer |
 
