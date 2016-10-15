@@ -8,10 +8,10 @@ Diese werden im docker-compose.yml gesetzt
 Alternativ kann das Image auch über ein langes Docker-Kommando gestartet werden:
 ```
 docker run --rm -it \
-    -e CONSUMER_KEY="KEY" \
-    -e CONSUMER_SECRET="SECRET" \
-    -e ACCESS_TOKEN="TOKEN" \
-    -e ACCESS_TOKEN_SECRET="TOKEN_SECRET" \
+    -e CONSUMER_KEY="myFabolousConsumerKey" \
+    -e CONSUMER_SECRET="myFabolouseConsumerSecret" \
+    -e ACCESS_TOKEN="myFabolouseAccessToken" \
+    -e ACCESS_TOKEN_SECRET="myFabolouseAccessTokenSecret" \
     my_image_name
 ```
 
