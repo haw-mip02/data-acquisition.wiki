@@ -1,13 +1,23 @@
 # Quick Start
-
-***
-
 Um das Docker Image zu starten muss `docker-compose` ausgeführt werden.
 
-Da die Credentials nicht gesetzt sind wird als erstes vermutlich ein 401 Fehler geworfen. Daher muss als nächstes sichergestellt werden, dass die nötigen Parameter übergeben werden die die Access Token für eine Twitter Application beinhalten.
+Da die Credentials standardmäßig nicht gesetzt sind wird nach dem Start vermutlich ein 401 Fehler geworfen. Daher muss als nächstes sichergestellt werden, dass die nötigen Parameter übergeben werden die die Access Token für eine Twitter Application beinhalten.
 
 Diese werden im docker-compose.yml gesetzt
 
+Alternativ kann das Image auch über ein langes Docker-Kommando gestartet werden:
+```
+docker run --rm -it \
+    -e CONSUMER_KEY="KEY" \
+    -e CONSUMER_SECRET="SECRET" \
+    -e ACCESS_TOKEN="TOKEN" \
+    -e ACCESS_TOKEN_SECRET="TOKEN_SECRET" \
+    my_image_name
+```
+
+
+# Konfigurations-Parameter
+Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 | **Parameter** | **Definition** |
 |----------|:-------------:|------:|
 | `CONSUMER_KEY` |Der Consumer Key der von Twitter bereitgestellt wird, im Default ist der Wert leer |
