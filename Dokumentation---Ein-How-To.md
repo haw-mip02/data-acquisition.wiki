@@ -1,7 +1,7 @@
 # Quick Start
 Um das Docker Image zu starten muss `docker-compose up` ausgeführt werden.
 
-Da die Credentials standardmäßig nicht gesetzt sind wird nach dem Start vermutlich ein 401 Fehler geworfen. Daher muss als nächstes sichergestellt werden, dass die nötigen Parameter übergeben werden die die Access Token für eine Twitter Application beinhalten.
+Da die Credentials standardmäßig nicht gesetzt sind wird nach dem Start ein Index_Error geworfen, da essentielle Parameter fehlen. Daher muss sichergestellt werden, dass die nötigen Parameter übergeben werden die die OAuth Access Token für eine Twitter Application beinhalten.
 
 Diese werden im docker-compose.yml gesetzt
 
