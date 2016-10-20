@@ -9,7 +9,7 @@ Es wird benötigt:
 ## Aufruf des Skripts
 Zum Starten des Skripts müssen vier Parameter angegeben werden:
 ```
-python twitter_stream.py 'CONSUMER_KEY' 'CONSUMER_SECRET' 'ACCESS_TOKEN' 'ACCESS_TOKEN_SECRET' 'TWEET_THRASHOLD' 
+python twitter_stream.py 'CONSUMER_KEY' 'CONSUMER_SECRET' 'ACCESS_TOKEN' 'ACCESS_TOKEN_SECRET' 'TWEET_THRESHOLD' 
 ```
 
 Die ersten vier Parameter repräsentieren die OAuth-Credentials, die zu einem Twitter-Account gehören. Der letzte beschreibt die Anzahl der Tweets die gebufferd an die Persitenz übergeben werden.
