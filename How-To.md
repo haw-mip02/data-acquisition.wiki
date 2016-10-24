@@ -26,4 +26,5 @@ Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 | `ACCESS_TOKEN` | Der Access Token der von Twitter bereitgestellt wird, im Default ist der Wert leer |
 | `ACCESS_TOKEN_SECRET` | Das Token Secret der von Twitter bereitgestellt wird, im Default ist der Wert leer |
 | `TWEET_THRESHOLD` | Die Anzahl der Tweets die intern gebuffert und dann gebündelt an die Persistenz weiter gegeben werden. Diese Variable wird im Dockerfile auf 20 gesetzt |
+| `DATABASE_REST_URL` | Die Host URL an der die REST-Schnittstelle der Datenbank gehostet und angesprochen wird. (z.B https://myDomain.com) |
 
