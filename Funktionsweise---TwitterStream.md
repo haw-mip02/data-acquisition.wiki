@@ -9,10 +9,10 @@ Es wird benötigt:
 ## Aufruf des Skripts
 Zum Starten des Skripts müssen vier Parameter angegeben werden:
 ```
-python twitter_stream.py 'CONSUMER_KEY' 'CONSUMER_SECRET' 'ACCESS_TOKEN' 'ACCESS_TOKEN_SECRET' 'TWEET_THRESHOLD' 
+python twitter_stream.py 'CONSUMER_KEY' 'CONSUMER_SECRET' 'ACCESS_TOKEN' 'ACCESS_TOKEN_SECRET' 'TWEET_THRESHOLD' 'DATABASE_REST_URL' 
 ```
 
-Die ersten vier Parameter repräsentieren die OAuth-Credentials, die zu einem Twitter-Account gehören. Der letzte beschreibt die Anzahl der Tweets die gebufferd an die Persitenz übergeben werden.
+Die ersten vier Parameter repräsentieren die OAuth-Credentials, die zu einem Twitter-Account gehören. Der vorletzte beschreibt die Anzahl der Tweets die gebufferd an die Persitenz übergeben werden.Die Database_Rest_URL ist der Hostteil der URL an der die REST Schnittstelle gehostet und angesprochen wird. (z.B https://myDomain.com)
 
 ## Was macht das Skript?
 Mittels tweepy startet das Skript einen Twitter-Stream, der von der Twitter Streaming API bereitgestellt wird.
