@@ -26,10 +26,10 @@ Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 
 | **Parameter** | **Required** | **Default** | **Definition** |
 |---------------|:------------:|:----------:|:---------------:|
-| `CONSUMER_KEY` | yes | '' |Der Consumer Key der von Twitter bereitgestellt wird, im Default ist der Wert leer |
-| `CONSUMER_SECRET` | yes | '' | Das Consumer Secret das von Twitter bereitgestellt wird, im Default ist der Wert leer |
-| `ACCESS_TOKEN` | yes | '' | Der Access Token der von Twitter bereitgestellt wird, im Default ist der Wert leer |
-| `ACCESS_TOKEN_SECRET` | yes | '' | Das Token Secret der von Twitter bereitgestellt wird, im Default ist der Wert leer |
-| `TWEET_THRESHOLD` | no | 20 | Die Anzahl der Tweets die intern gebuffert und dann gebündelt an die Persistenz weiter gegeben werden. Diese Variable wird im Dockerfile auf 20 gesetzt |
+| `CONSUMER_KEY` | yes | '' |Der Consumer Key der von Twitter bereitgestellt wird |
+| `CONSUMER_SECRET` | yes | '' | Das Consumer Secret das von Twitter bereitgestellt wird |
+| `ACCESS_TOKEN` | yes | '' | Der Access Token der von Twitter bereitgestellt wird |
+| `ACCESS_TOKEN_SECRET` | yes | '' | Das Token Secret der von Twitter bereitgestellt wird |
+| `TWEET_THRESHOLD` | no | 20 | Die Anzahl der Tweets die intern gebuffert und dann gebündelt an die Persistenz weiter gegeben werden |
 | `DATABASE_REST_URL` | yes | '' | Die Host URL an der die REST-Schnittstelle der Datenbank gehostet und angesprochen wird. (z.B https://myDomain.com) |
 
