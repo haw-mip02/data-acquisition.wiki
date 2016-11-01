@@ -35,7 +35,9 @@ Von San Diego bis zum St. Lorenz Strom (Ein Stück Kanada um den Rand der USA mi
 
 
 ##West-USA
+
 Von San Diego bis Rosevelt Country(Montana)
+
 | **Parameter** | **Value** |
 |---------------|:------------:|
 | `UPPER_RIGHT_LONGITUDE` | 48.371390 |
