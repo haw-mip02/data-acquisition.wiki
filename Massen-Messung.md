@@ -22,13 +22,31 @@ Lörach bis zur Ostsee
 | `LOWER_LEFT_LONGITUDE` | 47.650869|
 | `LOWER_LEFT_LATITUDE` | 7.597510 |
 
-##Amerika ohne Alaska
+##USA ohne Alaska
 
 Von San Diego bis zum St. Lorenz Strom (Ein Stück Kanada um den Rand der USA mit einzufangen)
 
 | **Parameter** | **Value** |
 |---------------|:------------:|
-| `UPPER_RIGHT_LONGITUDE` | 32.516336 |
-| `UPPER_RIGHT_LATITUDE` | -120.856379 |
-| `LOWER_LEFT_LONGITUDE` | 49.195841 |
-| `LOWER_LEFT_LATITUDE` |  -64.973808 |
+| `UPPER_RIGHT_LONGITUDE` | 49.195841 |
+| `UPPER_RIGHT_LATITUDE` | -64.973808 |
+| `LOWER_LEFT_LONGITUDE` | 32.516336 |
+| `LOWER_LEFT_LATITUDE` | -120.856379 | 
+
+
+##West-USA
+Von San Diego bis Rosevelt Country(Montana)
+| **Parameter** | **Value** |
+|---------------|:------------:|
+| `UPPER_RIGHT_LONGITUDE` | 48.371390 |
+| `UPPER_RIGHT_LATITUDE` | -104.058360 |
+| `LOWER_LEFT_LONGITUDE` | 32.516336 |
+| `LOWER_LEFT_LATITUDE` | -120.856379 |
+##Ost-USA
+
+| **Parameter** | **Value** |
+|---------------|:------------:|
+| `UPPER_RIGHT_LONGITUDE` |49.195841 |
+| `UPPER_RIGHT_LATITUDE` | -64.973808 |
+| `LOWER_LEFT_LONGITUDE` | 30.154898 |
+| `LOWER_LEFT_LATITUDE` | -104.276574 |
