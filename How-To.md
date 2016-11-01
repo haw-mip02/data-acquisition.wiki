@@ -15,7 +15,9 @@ docker run --rm -it \
     -e DATABASE_REST_URL="http://myFaboulousRESTServer"\
     my_image_name
 ```
+#Verknüpfung mit notwendigen Modulen
 
+Damit das Docker Image funktioniert muss dieser Container mit dem Container der Gruppe "Data Managemant" über Docker Links verknüpft werden. 
 
 # Konfigurations-Parameter
 Soll das Programm lokal gestartet werden müssen die folgenden Variablen im Aufruf eingegeben werden. Siehe Seite "Funktionsweise TwitterStream" unter dem Abschnitt "Aufruf des Skripts".
