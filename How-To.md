@@ -20,7 +20,6 @@ docker run --rm -it \
 Damit das Docker Image funktioniert muss dieser Container mit dem Container der Gruppe "Data Managemant" über Docker Links verknüpft werden. 
 
 # Konfigurations-Parameter
-Soll das Programm lokal gestartet werden müssen die folgenden Variablen im Aufruf eingegeben werden. Siehe Seite "Funktionsweise TwitterStream" unter dem Abschnitt "Aufruf des Skripts".
 
 Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 
@@ -32,4 +31,9 @@ Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 | `ACCESS_TOKEN_SECRET` | yes | '' | Das Token Secret der von Twitter bereitgestellt wird |
 | `TWEET_THRESHOLD` | no | 20 | Die Anzahl der Tweets die intern gebuffert und dann gebündelt an die Persistenz weiter gegeben werden |
 | `DATABASE_REST_URL` | yes | '' | Die Host URL an der die REST-Schnittstelle der Datenbank gehostet und angesprochen wird. (z.B https://myDomain.com) |
+| `UPPER_RIGHT_LONGITUDE` | no | '9.391045899999995' | Längengrad der oberen rechten Ecke des Quadrats in dem die Tweets liegen sollen |
+| `UPPER_RIGHT_LATITUDE` | no | '53.11264' | Breitengrad der oberen rechten Ecke des Quadrats in dem die Tweets liegen sollen|
+| `LOWER_LEFT_LONGITUDE` | no | '11.451602200000025' |  Längengrad der unteren linken Ecke des Quadrats in dem die Tweets liegen sollen |
+| `LOWER_LEFT_LATITUDE` | no | '53.8979416' |  Breitengrad der unteren linken Ecke des Quadrats in dem die Tweets liegen sollen |
+| `DEBUGGING` | no | 'true' | Stellt den Debug Modus ein, im Debug Modus werden die erhaltenen Tweets auf der Konsole ausgegeben |
 
