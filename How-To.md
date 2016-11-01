@@ -15,7 +15,7 @@ docker run --rm -it \
     -e DATABASE_REST_URL="http://myFaboulousRESTServer"\
     my_image_name
 ```
-#Verknüpfung mit notwendigen Modulen
+# Verknüpfung mit notwendigen Modulen
 
 Damit das Docker Image funktioniert muss dieser Container mit dem Container der Gruppe "Data Managemant" über Docker Links verknüpft werden. 
 
@@ -24,8 +24,8 @@ Soll das Programm lokal gestartet werden müssen die folgenden Variablen im Aufr
 
 Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 
-| **Parameter** | **Definition** |
-|----------|:-------------:|------:|
+| **Parameter** | **Required** | **Default**| **Definition** |
+|----------|-------------|------|
 | `CONSUMER_KEY` |Der Consumer Key der von Twitter bereitgestellt wird, im Default ist der Wert leer |
 | `CONSUMER_SECRET` | Das Consumer Secret das von Twitter bereitgestellt wird, im Default ist der Wert leer |
 | `ACCESS_TOKEN` | Der Access Token der von Twitter bereitgestellt wird, im Default ist der Wert leer |
