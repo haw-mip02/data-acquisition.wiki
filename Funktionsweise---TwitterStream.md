@@ -14,7 +14,7 @@ python twitter_stream.py 'CONFIG_FILE_PATH'
 Der übergebene Parameter gibt an wo das yml File mit der Configarion liegt.
 
 ## Konfiguration über das yml-File
-Die Konfiguration der einzelnen Parameter (Siehe ) findet in einem config.yml-File statt. Dort werden die Environment Variablen ausgelesen oder ggf. durch den Default repräsentiert.
+Die Konfiguration der einzelnen Parameter (Siehe How-To --> Konfigurations-Parameter) findet in einem config.yml-File statt. Dort werden die Environment Variablen ausgelesen oder ggf. durch den Default repräsentiert.
 
 ## Was macht das Skript?
 Mittels tweepy startet das Skript einen Twitter-Stream, der von der Twitter Streaming API bereitgestellt wird.
