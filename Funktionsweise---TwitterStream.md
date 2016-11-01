@@ -9,7 +9,7 @@ Es wird benötigt:
 ## Aufruf des Skripts
 Zum Starten des Skripts müssen 5-6 Parameter angegeben werden:
 ```
-python twitter_stream.py 'CONSUMER_KEY' 'CONSUMER_SECRET' 'ACCESS_TOKEN' 'ACCESS_TOKEN_SECRET' 'TWEET_THRESHOLD' 'DATABASE_REST_URL' 
+python twitter_stream.py 'CONFIG_FILE_PATH'
 ```
 
 Die ersten vier Parameter repräsentieren die OAuth-Credentials, die zu einem Twitter-Account gehören. Der fünfte Parameter beschreibt die Anzahl der Tweets die gebufferd an die Persistenz übergeben werden. Die Database_Rest_URL ist der Hostteil der URL an der die REST Schnittstelle gehostet und angesprochen wird. (z.B https://myDomain.com)  
