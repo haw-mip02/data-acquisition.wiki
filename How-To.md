@@ -25,7 +25,7 @@ Soll das Programm lokal gestartet werden müssen die folgenden Variablen im Aufr
 Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 
 | **Parameter** | **Required** | **Default** | **Definition** |
-|---------------|:------------:|:----------:|---------------:|
+|---------------|:------------:|:----------:|:---------------:|
 | `CONSUMER_KEY` | yes | '' |Der Consumer Key der von Twitter bereitgestellt wird, im Default ist der Wert leer |
 | `CONSUMER_SECRET` | yes | '' | Das Consumer Secret das von Twitter bereitgestellt wird, im Default ist der Wert leer |
 | `ACCESS_TOKEN` | yes | '' | Der Access Token der von Twitter bereitgestellt wird, im Default ist der Wert leer |
