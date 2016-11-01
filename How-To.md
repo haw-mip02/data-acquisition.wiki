@@ -12,11 +12,14 @@ docker run --rm -it \
     -e CONSUMER_SECRET="myFabolouseConsumerSecret" \
     -e ACCESS_TOKEN="myFabolouseAccessToken" \
     -e ACCESS_TOKEN_SECRET="myFabolouseAccessTokenSecret" \
+    -e DATABASE_REST_URL="http://myFaboulousRESTServer"\
     my_image_name
 ```
 
 
 # Konfigurations-Parameter
+Soll das Programm lokal gestartet werden müssen die folgenden Variablen im Aufruf eingegeben werden. Siehe Seite "Funktionsweise TwitterStream" unter dem Abschnitt "Aufruf des Skripts".
+
 Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 
 | **Parameter** | **Definition** |
