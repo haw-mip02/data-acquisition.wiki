@@ -1,4 +1,6 @@
-Für die Einschätzung der Menge an Tweets die über die API kommen werden Tests mit verschiedenen Geo Bereichen durchgeführt
+Für die Einschätzung der Menge an Tweets die über die API kommen werden Tests mit verschiedenen Geo Bereichen durchgeführt.
+
+Wie sich gezeigt, lohnt es nicht mit mehreren Listenern auf derselben Geo-Location zu lauschen: Man bekommt dieselben Tweets geliefert.
 
 ##Hamburg
 
