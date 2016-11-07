@@ -55,6 +55,9 @@ Von San Diego bis Rosevelt Country(Montana)
 | `LOWER_LEFT_LONGITUDE` | -120.856379 |
 | `LOWER_LEFT_LATITUDE` | 32.516336 |
 
+### Beobachtung
+Es sind innerhalb von 10 Minuten 2732 Tweets angekommen.
+
 ##Ost-USA
 
  Von El Paso bis St. Lorenz Strom (Ein Stück Kanada um den Rand der USA mit einzufangen)
