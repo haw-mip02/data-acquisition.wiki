@@ -2,7 +2,7 @@ Für die Einschätzung der Menge an Tweets die über die API kommen werden Tests
 
 Wie sich gezeigt, lohnt es nicht mit mehreren Listenern auf derselben Geo-Location zu lauschen: Man bekommt dieselben Tweets geliefert.
 
-Die Tests wurden an einem Montag Nachmittag zwischen 16:30 und 17:30 gemacht. Die Zeitverschiebung ist zu beachten.
+Die Tests wurden an einem Montag Nachmittag zwischen 16:30 und 17:30 gemacht. Die Zeitverschiebung ist zu beachten. Es ist außerdem zu beachten, dass es Momentaufnahmen sind. Die Mess-Werte können sich daher stark verschieben.
 
 ##Hamburg
 
