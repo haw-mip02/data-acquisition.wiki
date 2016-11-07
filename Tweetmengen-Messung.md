@@ -25,6 +25,9 @@ Lörach bis zur Ostsee
 | `LOWER_LEFT_LONGITUDE` | 7.597510 |
 | `LOWER_LEFT_LATITUDE` | 47.650869 |
 
+### Beobachtung
+Es sind innerhalb von 10 Minuten 333 Tweets angekommen.
+
 ##USA ohne Alaska
 
 Von San Diego bis zum St. Lorenz Strom (Ein Stück Kanada um den Rand der USA mit einzufangen)
