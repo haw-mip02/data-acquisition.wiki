@@ -70,3 +70,6 @@ Es sind innerhalb von 10 Minuten 2732 Tweets angekommen.
 | `UPPER_RIGHT_LATITUDE` | 49.195841 |
 | `LOWER_LEFT_LONGITUDE` | -104.276574 |
 | `LOWER_LEFT_LATITUDE` | 30.154898 |
+
+### Beobachtung
+Es sind innerhalb von 10 Minuten 14368 Tweets angekommen.
