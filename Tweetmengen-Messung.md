@@ -31,10 +31,10 @@ Von San Diego bis zum St. Lorenz Strom (Ein Stück Kanada um den Rand der USA mi
 
 | **Parameter** | **Value** |
 |---------------|:------------:|
-| `UPPER_RIGHT_LONGITUDE` | 49.195841 |
-| `UPPER_RIGHT_LATITUDE` | -64.973808 |
-| `LOWER_LEFT_LONGITUDE` | 32.516336 |
-| `LOWER_LEFT_LATITUDE` | -120.856379 | 
+| `UPPER_RIGHT_LONGITUDE` | -64.973808 |
+| `UPPER_RIGHT_LATITUDE` | 49.195841 |
+| `LOWER_LEFT_LONGITUDE` | -120.856379 |
+| `LOWER_LEFT_LATITUDE` | 32.516336 | 
 
 
 ##West-USA
@@ -43,10 +43,10 @@ Von San Diego bis Rosevelt Country(Montana)
 
 | **Parameter** | **Value** |
 |---------------|:------------:|
-| `UPPER_RIGHT_LONGITUDE` | 48.371390 |
-| `UPPER_RIGHT_LATITUDE` | -104.058360 |
-| `LOWER_LEFT_LONGITUDE` | 32.516336 |
-| `LOWER_LEFT_LATITUDE` | -120.856379 |
+| `UPPER_RIGHT_LONGITUDE` | -104.058360 |
+| `UPPER_RIGHT_LATITUDE` | 48.371390 |
+| `LOWER_LEFT_LONGITUDE` | -120.856379 |
+| `LOWER_LEFT_LATITUDE` | 32.516336 |
 
 ##Ost-USA
 
@@ -54,7 +54,7 @@ Von San Diego bis Rosevelt Country(Montana)
 
 | **Parameter** | **Value** |
 |---------------|:------------:|
-| `UPPER_RIGHT_LONGITUDE` |49.195841 |
-| `UPPER_RIGHT_LATITUDE` | -64.973808 |
-| `LOWER_LEFT_LONGITUDE` | 30.154898 |
-| `LOWER_LEFT_LATITUDE` | -104.276574 |
+| `UPPER_RIGHT_LONGITUDE` | -64.973808 |
+| `UPPER_RIGHT_LATITUDE` | 49.195841 |
+| `LOWER_LEFT_LONGITUDE` | -104.276574 |
+| `LOWER_LEFT_LATITUDE` | 30.154898 |
