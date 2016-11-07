@@ -41,6 +41,8 @@ Von San Diego bis zum St. Lorenz Strom (Ein Stück Kanada um den Rand der USA mi
 | `LOWER_LEFT_LONGITUDE` | -120.856379 |
 | `LOWER_LEFT_LATITUDE` | 32.516336 | 
 
+### Beobachtung
+Es sind innerhalb von 10 Minuten 13610 Tweets angekommen.
 
 ##West-USA
 
