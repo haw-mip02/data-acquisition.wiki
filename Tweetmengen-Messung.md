@@ -22,8 +22,8 @@ Lörach bis zur Ostsee
 |---------------|:------------:|
 | `UPPER_RIGHT_LONGITUDE` | 13.903661 |
 | `UPPER_RIGHT_LATITUDE` | 54.775587 |
-| `LOWER_LEFT_LONGITUDE` | 47.650869 |
-| `LOWER_LEFT_LATITUDE` | 7.597510 |
+| `LOWER_LEFT_LONGITUDE` | 7.597510 |
+| `LOWER_LEFT_LATITUDE` | 47.650869 |
 
 ##USA ohne Alaska
 
