@@ -6,10 +6,10 @@ Von Rothenburg(Wümme) bis Winsen
 
 | **Parameter** | **Value** |
 |---------------|:------------:|
-| `UPPER_RIGHT_LONGITUDE` | 9.391045899999995 |
-| `UPPER_RIGHT_LATITUDE` | 53.11264 |
-| `LOWER_LEFT_LONGITUDE` | 11.451602200000025 |
-| `LOWER_LEFT_LATITUDE` | 53.8979416 |
+| `UPPER_RIGHT_LONGITUDE` | 11.451602200000025 |
+| `UPPER_RIGHT_LATITUDE` | 53.8979416 |
+| `LOWER_LEFT_LONGITUDE` | 9.391045899999995 | 
+| `LOWER_LEFT_LATITUDE` | 53.11264 |
 
 ### Beobachtung
 Es sind innerhalb von 10 Minuten 37 Tweets angekommen. Teilweise in Sekunden-Abständen. Vermutlich wird nicht sehr viel in Hamburg mit Geo-Location getweetet.
