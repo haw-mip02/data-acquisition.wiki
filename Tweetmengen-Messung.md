@@ -11,6 +11,9 @@ Von Rothenburg(Wümme) bis Winsen
 | `LOWER_LEFT_LONGITUDE` | 11.451602200000025 |
 | `LOWER_LEFT_LATITUDE` | 53.8979416 |
 
+### Beobachtung
+Es sind innerhalb von 10 Minuten 37 Tweets angekommen. Teilweise in Sekunden-Abständen. Vermutlich wird nicht sehr viel in Hamburg mit Geo-Location getweetet.
+
 ##Deutschland
 
 Lörach bis zur Ostsee
