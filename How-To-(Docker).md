@@ -36,4 +36,5 @@ Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 | `LOWER_LEFT_LONGITUDE` | no | '11.451602200000025' |  Längengrad der unteren linken Ecke des Quadrats in dem die Tweets liegen sollen |
 | `LOWER_LEFT_LATITUDE` | no | '53.8979416' |  Breitengrad der unteren linken Ecke des Quadrats in dem die Tweets liegen sollen |
 | `DEBUGGING` | no | 'true' | Stellt den Debug Modus ein, im Debug Modus werden die erhaltenen Tweets auf der Konsole ausgegeben |
+| `DRY_RUN` | no | 'false' | Stellt den Dry Run Modus ein, im Dry Run Modus wird ein Tweet Counter auf der Konsole ausgegeben|
 
