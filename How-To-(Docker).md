@@ -36,5 +36,6 @@ Dieses Image wird durch folgende Environment-Variablen konfiguriert:
 | `LOWER_LEFT_LONGITUDE` | no | '9.391045899999995' |  Längengrad der unteren linken Ecke des Quadrats in dem die Tweets liegen sollen |
 | `LOWER_LEFT_LATITUDE` | no | '53.11264' |  Breitengrad der unteren linken Ecke des Quadrats in dem die Tweets liegen sollen |
 | `DEBUGGING` | no | 'false' | Stellt den Debug Modus ein, im Debug Modus werden die erhaltenen Tweets auf der Konsole ausgegeben |
-| `DRY_RUN` | no | 'false' | Stellt den Dry Run Modus ein, im Dry Run Modus wird ein Tweet Counter auf der Konsole ausgegeben|
+| `DRY_RUN` | no | 'false' | Stellt den Dry Run Modus ein, im Dry Run Modus werden die Tweets nicht an die Persistenz gesendet |
+| `DB_ACCESS_TOKEN` | yes | 'superSecret' | Authentifizierungstoken zur Kommunikation mit der DB von AG4 |
 
